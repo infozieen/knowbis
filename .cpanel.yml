@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/knowlafc/public_html/
+    - /bin/cp -f index.html about.html services.html training.html profile.html projects.html contact.html style-guide.html $DEPLOYPATH
+    - /bin/cp -Rf assets $DEPLOYPATH
