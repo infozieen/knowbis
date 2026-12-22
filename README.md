@@ -10,13 +10,13 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 
 ## Files
 
-- `index.html`, `about.html`, `services.html`, `training.html`, `projects.html`, `contact.html`: the website pages
+- `index.html`, `about.html`, `services.html`, `training.html`, `profile.html`, `contact.html`: the website pages
 - `style-guide.html`: logo, colours, type and components
 - `assets/`: logo, portrait, shared styles and script
 
 ## Before launch
 
-- Replace the three `[Project title]` cards in `projects.html` with real projects
+- Get Dr Kahtan's approval for everything on `profile.html`
 - Connect the enquiry form and write the privacy policy
 - Get approval for the founder's photo, biography and research list
 - Confirm the services, phone number and email address

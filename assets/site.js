@@ -9,7 +9,7 @@ if (menuButton && menu) {
   });
 }
 
-// Research topic filter (Projects page)
+// Research topic filter (not used at the moment)
 const filters = document.querySelectorAll('[data-filter]');
 filters.forEach((button) => {
   button.addEventListener('click', () => {
