@@ -10,14 +10,15 @@ Push to `main`, then in cPanel open Git Version Control, choose Manage, press Up
 
 ## Files
 
-- `index.html`, `about.html`, `services.html`, `training.html`, `profile.html`, `contact.html`: the website pages
+- `index.html`, `about.html`, `services.html`, `training.html`, `profile.html`, `contact.html`, `privacy.html`: the website pages
 - `style-guide.html`: logo, colours, type and components
 - `assets/`: logo, portrait, shared styles and script
 
 ## Before launch
 
 - Get Dr Kahtan's approval for everything on `profile.html`
-- Add an enquiry form and a privacy policy
+- Have the privacy policy checked by the client before relying on it
+- Add an enquiry form once support@knowbis.net exists
 - Get approval for the founder's photo, biography and research list
 - Confirm the services, phone number and email address
 
