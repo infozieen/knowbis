@@ -2,11 +2,11 @@
 
 Design preview for the rebuild of knowbis.net, by Zieen Web Services.
 
-This is a static HTML version of the design for client review. The live site is planned as a WordPress build.
+Live at https://knowbis.net, hosted on Namecheap and deployed from this repository through cPanel Git Version Control.
 
-## View it
+## Updating the live site
 
-Download the repository and open `index.html` in a browser. There is nothing to install.
+Push to `main`, then in cPanel open Git Version Control, choose Manage, press Update from Remote, then Deploy HEAD Commit. `.cpanel.yml` copies the pages and `assets/` into `public_html`.
 
 ## Files
 
@@ -17,9 +17,8 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 ## Before launch
 
 - Get Dr Kahtan's approval for everything on `profile.html`
-- Connect the enquiry form and write the privacy policy
+- Add an enquiry form and a privacy policy
 - Get approval for the founder's photo, biography and research list
 - Confirm the services, phone number and email address
-- Remove the `noindex` tag from each page, which keeps the preview out of search engines
 
 Do not commit passwords, API keys or client data.
